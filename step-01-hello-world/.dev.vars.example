@@ -1,0 +1,3 @@
+# Step 01 needs no secrets.
+# Later steps list their local secrets here with placeholder values.
+# Copy this file to .dev.vars (never committed) and fill in real values.
